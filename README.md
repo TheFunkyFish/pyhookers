@@ -1,6 +1,8 @@
 # pyhookers
 Collection of hooking scripts mostly fastAPI and uvicorn
 
+USE AT YOU OWN RISK
+
 ## open_code_hooker.py — UUID credential authentication
 
 `open_code_hooker.py` now requires a **UUID credential** on every proxied request.
